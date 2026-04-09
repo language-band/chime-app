@@ -1,0 +1,4 @@
+// macOS Deployment Target Configuration
+// This sets the minimum macOS version to 10.15 for compatibility
+
+MACOSX_DEPLOYMENT_TARGET = 10.15
