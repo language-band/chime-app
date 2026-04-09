@@ -1,0 +1,16 @@
+Chime
+Copyright (C) 2026 Lulin P. All rights reserved.
+Contact: Jonahpeng@outlook.com
+
+Disclaimer
+This software is provided "as is", without warranty of any kind.
+The author is not liable for direct or indirect data loss, service interruption,
+or any other damages caused by use of the application.
+
+Open-source acknowledgements
+This product is built with Flutter and third-party open-source packages,
+including window_manager, flutter_acrylic, tray_manager, provider,
+shared_preferences, http, file_selector, path_provider, and audioplayers.
+
+For complete third-party license texts, open Chime and use:
+About Chime -> View Licenses

@@ -1,0 +1,22 @@
+Chime Third-Party Notices
+
+Chime is built with Flutter and several third-party open-source packages.
+This file provides a concise acknowledgement list for distribution packaging.
+
+Core runtime components
+- Flutter
+- window_manager
+- flutter_acrylic
+- tray_manager
+- provider
+- shared_preferences
+- http
+- file_selector
+- path_provider
+- audioplayers
+
+Distribution note
+Open Chime and use:
+About Chime -> View Licenses
+
+That viewer shows the bundled third-party license texts that ship with the app.
